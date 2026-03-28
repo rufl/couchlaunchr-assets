@@ -1,0 +1,61 @@
+{
+  "lwjgl": {
+    "version": "2.9.3",
+    "lwjgl_jar": {
+      "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl/lwjgl/2.9.3/lwjgl-2.9.3.jar",
+      "filename": "lwjgl.jar",
+      "sha256": "527d509f60132e5b2653c7fc0f8cf299d6f698f4a8013342bef47705dc57ed3f",
+      "mirrors": []
+    },
+    "natives_jar": {
+      "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl/lwjgl-platform/2.9.3/lwjgl-platform-2.9.3-natives-linux.jar",
+      "filename": "lwjgl-platform-natives-linux.jar",
+      "sha256": "bde1c15125d668f4a1a2be996c8e4cc1b299748803fe8fe9cd367d4dfa4c052a",
+      "mirrors": []
+    }
+  },
+  "mods": {
+    "classic_plus": {
+      "client_jar": {
+        "url": "https://github.com/rufl/couchlaunchr-assets/releases/download/legacy-plus-v1/classicplus_client.jar",
+        "filename": "client.jar",
+        "sha256": "2b2c57b01ced1b00b826c9f7ebca177b0e7d5cbff6de3b9bed161a868e6689c0",
+        "mirrors": []
+      },
+      "server_jar": {
+        "url": "https://github.com/rufl/couchlaunchr-assets/releases/download/legacy-plus-v1/classicplus_server.jar",
+        "filename": "server.jar",
+        "sha256": "7e21d8e1f91360083c37571219af4f666aa88cd4d0015be5aefe1ad2c0482a7b",
+        "mirrors": []
+      }
+    },
+    "indev_plus": {
+      "client_jar": {
+        "url": "https://github.com/rufl/couchlaunchr-assets/releases/download/legacy-plus-v1/indevplus_client.jar",
+        "filename": "client.jar",
+        "sha256": "9177bad042016278e034c6a9271974c6050ed8af70dc25445e7e6a1a22ff6e97",
+        "mirrors": []
+      },
+      "server_jar": {
+        "url": "https://github.com/rufl/couchlaunchr-assets/releases/download/legacy-plus-v1/indevplus_server.jar",
+        "filename": "server.jar",
+        "sha256": "a64afc9a13656b74072849772d1c44064ed5dcde01e8b1cecd8ba498735509cd",
+        "mirrors": []
+      }
+    },
+    "infdev_plus": {
+      "client_jar": {
+        "url": "https://github.com/rufl/couchlaunchr-assets/releases/download/legacy-plus-v1/infdevplus_client.jar",
+        "filename": "client.jar",
+        "sha256": "d94b8e0c853bcea73504c05b47becd22e237774c208c66de2a94c40f22514e1d",
+        "mirrors": []
+      },
+      "server_jar": {
+        "url": "",
+        "filename": "server.jar",
+        "sha256": null,
+        "mirrors": []
+      }
+    }
+  }
+}
